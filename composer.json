@@ -23,9 +23,9 @@
         "source": "https://git.drupalcode.org/project/onesignal"
     },
     "require": {
-        "drupal/core": "^9 || ^10",
+        "drupal/core": "^10.3 || ^11",
         "norkunas/onesignal-php-api": "^2.9",
         "nyholm/psr7": "^1.5",
-        "symfony/http-client": "^5.4"
+        "symfony/http-client": "^5.4 || ^6.4 || ^7.0"
     }
 }

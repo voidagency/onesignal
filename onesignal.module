@@ -149,7 +149,7 @@ function onesignal_page_attachments(&$attachments) {
       'extra_js' => implode(PHP_EOL, $extra_js),
     ],
   ];
-  $inline_js = \Drupal::service('renderer')->renderPlain($inline_js);
+  $inline_js = \Drupal::service('renderer')->renderInIsolation($inline_js);
 
   // Attach inline js.
   $attachments['#attached']['html_head'][] = [
