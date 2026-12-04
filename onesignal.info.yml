@@ -1,0 +1,6 @@
+name: 'OneSignal'
+type: module
+description: 'Integrates OneSignal, a push notification service.'
+core_version_requirement: ^9 || ^10
+package: 'OneSignal'
+configure: onesignal.config_form
