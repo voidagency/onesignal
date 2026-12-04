@@ -27,5 +27,8 @@
         "norkunas/onesignal-php-api": "^2.9",
         "nyholm/psr7": "^1.5",
         "symfony/http-client": "^5.4 || ^6.4 || ^7.0"
+    },
+    "replace": {
+        "drupal/onesignal": "self.version"
     }
 }
